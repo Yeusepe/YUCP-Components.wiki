@@ -1,4 +1,4 @@
-[text](url)# Symmetric Armature Auto-Link
+# Symmetric Armature Auto-Link
 
 **Automatically attach objects to left/right body parts with intelligent side detection.**
 
