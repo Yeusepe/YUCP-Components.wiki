@@ -1,5 +1,11 @@
 # YUCP Components Wiki
 
+
+***
+# Heads up, this is VERY wip. I am missing pictures, and other components and stuff. If you have any questions, want features, or other stuff, head on over to https://yucp.club/ and join our discord!
+***
+
+
 Welcome to the YUCP Components documentation. This wiki provides comprehensive guides for all components, from quick start tutorials to deep technical details.
 
 ## Table of Contents
