@@ -276,7 +276,7 @@ Since this component creates a VRCFury Armature Link, it's compatible with all V
 ## FAQ
 
 ### Q: Can I use this on non-humanoid bones?
-**A**: No. This component only works with Unity's humanoid bone system. For custom bones (ears, tails, etc.), use the [Closest Bone Auto-Link](Closest-Bone-Auto-Link.md) component instead.
+**A**: No. This component only works with Unity's humanoid bone system. For custom bones (ears, tails, etc.), use the [Closest Bone Auto-Link](Closest-Bone-Auto-Link) component instead.
 
 ### Q: Does this work with Modular Avatar?
 **A**: This component creates VRCFury armature links. For Modular Avatar compatibility, use Modular Avatar's own bone proxy system.
