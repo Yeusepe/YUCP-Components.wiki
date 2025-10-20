@@ -7,32 +7,32 @@ Welcome to the YUCP Components documentation. This wiki provides comprehensive g
 ### Armature Components
 These components handle automatic attachment and linking to avatar bones.
 
-- **[Symmetric Armature Auto-Link](Symmetric-Armature-Auto-Link.md)** - Automatically attach objects to left/right body parts with smart side detection
-- **[Closest Bone Auto-Link](Closest-Bone-Auto-Link.md)** - Find and attach to the nearest bone, including custom bones like ears and tails
-- **[View Position & Head Auto-Link](View-Position-Head-Auto-Link.md)** - Position objects at avatar view position with optional eye alignment
+- **[Symmetric Armature Auto-Link](Symmetric-Armature-Auto-Link)** - Automatically attach objects to left/right body parts with smart side detection
+- **[Closest Bone Auto-Link](Closest-Bone-Auto-Link)** - Find and attach to the nearest bone, including custom bones like ears and tails
+- **[View Position & Head Auto-Link](View-Position-Head-Auto-Link)** - Position objects at avatar view position with optional eye alignment
 
 ### Mesh Components
 These components manipulate meshes for optimized clothing and body hiding.
 
-- **[Auto Body Hider](Auto-Body-Hider.md)** - Automatically hide body parts under clothing with GPU-accelerated detection
-- **[Auto UDIM Discard](Auto-UDIM-Discard.md)** (BETA) - Detect UV regions and create UDIM discard toggles automatically
-- **[UV Discard Toggle](UV-Discard-Toggle.md)** (BETA) - Manual UDIM discard toggle for clothing/body coordination
+- **[Auto Body Hider](Auto-Body-Hider)** - Automatically hide body parts under clothing with GPU-accelerated detection
+- **[Auto UDIM Discard](Auto-UDIM-Discard)** (BETA) - Detect UV regions and create UDIM discard toggles automatically
+- **[UV Discard Toggle](UV-Discard-Toggle)** (BETA) - Manual UDIM discard toggle for clothing/body coordination
 
 ### Animation Components
 These components generate animations automatically.
 
-- **[Auto Grip Generator](Auto-Grip-Generator.md)** (BETA) - Generate hand grip animations using finger tip positioning
+- **[Auto Grip Generator](Auto-Grip-Generator)** (BETA) - Generate hand grip animations using finger tip positioning
 
 ### Input Components
 These components handle input mapping and emulation.
 
-- **[Gesture Manager Input Emulator](Gesture-Manager-Input-Emulator.md)** (BETA) - Map keyboard and controller inputs to Gesture Manager parameters
+- **[Gesture Manager Input Emulator](Gesture-Manager-Input-Emulator)** (BETA) - Map keyboard and controller inputs to Gesture Manager parameters
 
 ### Developer Tools
 Tools for package creators and advanced users.
 
-- **[Package Exporter](Package-Exporter.md)** - Export Unity packages with obfuscation, dependencies, and batch processing
-- **[Developer Guide](Developer-Guide.md)** - Create your own YUCP-compatible components
+- **[Package Exporter](Package-Exporter)** - Export Unity packages with obfuscation, dependencies, and batch processing
+- **[Developer Guide](Developer-Guide)** - Create your own YUCP-compatible components
 
 ## Quick Reference
 
@@ -140,9 +140,9 @@ Components marked as BETA are experimental and may have limitations:
 
 ## Changelog
 
-See [CHANGELOG.md](../CHANGELOG.md) for version history and recent updates.
+See [CHANGELOG](../CHANGELOG) for version history and recent updates.
 
 ## License
 
-MIT License - See [LICENSE.md](../LICENSE.md)
+MIT License - See [LICENSE](../LICENSE)
 
